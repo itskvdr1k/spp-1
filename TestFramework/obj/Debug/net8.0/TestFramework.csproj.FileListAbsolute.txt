@@ -1,0 +1,11 @@
+D:\projects\Лабы\3-й курс\pppp\TestFramework\obj\Debug\net8.0\TestFramework.GeneratedMSBuildEditorConfig.editorconfig
+D:\projects\Лабы\3-й курс\pppp\TestFramework\obj\Debug\net8.0\TestFramework.AssemblyInfoInputs.cache
+D:\projects\Лабы\3-й курс\pppp\TestFramework\obj\Debug\net8.0\TestFramework.AssemblyInfo.cs
+D:\projects\Лабы\3-й курс\pppp\TestFramework\obj\Debug\net8.0\TestFramework.csproj.CoreCompileInputs.cache
+D:\projects\Лабы\3-й курс\pppp\TestFramework\bin\Debug\net8.0\TestFramework.deps.json
+D:\projects\Лабы\3-й курс\pppp\TestFramework\bin\Debug\net8.0\TestFramework.dll
+D:\projects\Лабы\3-й курс\pppp\TestFramework\bin\Debug\net8.0\TestFramework.pdb
+D:\projects\Лабы\3-й курс\pppp\TestFramework\obj\Debug\net8.0\TestFramework.dll
+D:\projects\Лабы\3-й курс\pppp\TestFramework\obj\Debug\net8.0\refint\TestFramework.dll
+D:\projects\Лабы\3-й курс\pppp\TestFramework\obj\Debug\net8.0\TestFramework.pdb
+D:\projects\Лабы\3-й курс\pppp\TestFramework\obj\Debug\net8.0\ref\TestFramework.dll

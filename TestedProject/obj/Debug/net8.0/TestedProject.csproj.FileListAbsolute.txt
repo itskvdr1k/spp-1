@@ -1,0 +1,11 @@
+D:\projects\Лабы\3-й курс\pppp\TestedProject\obj\Debug\net8.0\TestedProject.GeneratedMSBuildEditorConfig.editorconfig
+D:\projects\Лабы\3-й курс\pppp\TestedProject\obj\Debug\net8.0\TestedProject.AssemblyInfoInputs.cache
+D:\projects\Лабы\3-й курс\pppp\TestedProject\obj\Debug\net8.0\TestedProject.AssemblyInfo.cs
+D:\projects\Лабы\3-й курс\pppp\TestedProject\obj\Debug\net8.0\TestedProject.csproj.CoreCompileInputs.cache
+D:\projects\Лабы\3-й курс\pppp\TestedProject\bin\Debug\net8.0\TestedProject.deps.json
+D:\projects\Лабы\3-й курс\pppp\TestedProject\bin\Debug\net8.0\TestedProject.dll
+D:\projects\Лабы\3-й курс\pppp\TestedProject\bin\Debug\net8.0\TestedProject.pdb
+D:\projects\Лабы\3-й курс\pppp\TestedProject\obj\Debug\net8.0\TestedProject.dll
+D:\projects\Лабы\3-й курс\pppp\TestedProject\obj\Debug\net8.0\refint\TestedProject.dll
+D:\projects\Лабы\3-й курс\pppp\TestedProject\obj\Debug\net8.0\TestedProject.pdb
+D:\projects\Лабы\3-й курс\pppp\TestedProject\obj\Debug\net8.0\ref\TestedProject.dll

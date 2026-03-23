@@ -1,0 +1,139 @@
+{
+  "version": 3,
+  "targets": {
+    "net8.0": {
+      "TestedProject/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v8.0",
+        "compile": {
+          "bin/placeholder/TestedProject.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/TestedProject.dll": {}
+        }
+      },
+      "TestFramework/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v8.0",
+        "compile": {
+          "bin/placeholder/TestFramework.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/TestFramework.dll": {}
+        }
+      },
+      "Tests/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v8.0",
+        "dependencies": {
+          "TestFramework": "1.0.0",
+          "TestedProject": "1.0.0"
+        },
+        "compile": {
+          "bin/placeholder/Tests.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/Tests.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "TestedProject/1.0.0": {
+      "type": "project",
+      "path": "../TestedProject/TestedProject.csproj",
+      "msbuildProject": "../TestedProject/TestedProject.csproj"
+    },
+    "TestFramework/1.0.0": {
+      "type": "project",
+      "path": "../TestFramework/TestFramework.csproj",
+      "msbuildProject": "../TestFramework/TestFramework.csproj"
+    },
+    "Tests/1.0.0": {
+      "type": "project",
+      "path": "../Tests/Tests.csproj",
+      "msbuildProject": "../Tests/Tests.csproj"
+    }
+  },
+  "projectFileDependencyGroups": {
+    "net8.0": [
+      "TestFramework >= 1.0.0",
+      "TestedProject >= 1.0.0",
+      "Tests >= 1.0.0"
+    ]
+  },
+  "packageFolders": {
+    "C:\\Users\\Asus\\.nuget\\packages\\": {}
+  },
+  "project": {
+    "version": "1.0.0",
+    "restore": {
+      "projectUniqueName": "D:\\projects\\Лабы\\3-й курс\\pppp\\Lab1\\TestRunner.csproj",
+      "projectName": "TestRunner",
+      "projectPath": "D:\\projects\\Лабы\\3-й курс\\pppp\\Lab1\\TestRunner.csproj",
+      "packagesPath": "C:\\Users\\Asus\\.nuget\\packages\\",
+      "outputPath": "D:\\projects\\Лабы\\3-й курс\\pppp\\Lab1\\obj\\",
+      "projectStyle": "PackageReference",
+      "configFilePaths": [
+        "C:\\Users\\Asus\\AppData\\Roaming\\NuGet\\NuGet.Config",
+        "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+      ],
+      "originalTargetFrameworks": [
+        "net8.0"
+      ],
+      "sources": {
+        "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+        "https://api.nuget.org/v3/index.json": {}
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "projectReferences": {
+            "D:\\projects\\Лабы\\3-й курс\\pppp\\TestedProject\\TestedProject.csproj": {
+              "projectPath": "D:\\projects\\Лабы\\3-й курс\\pppp\\TestedProject\\TestedProject.csproj"
+            },
+            "D:\\projects\\Лабы\\3-й курс\\pppp\\TestFramework\\TestFramework.csproj": {
+              "projectPath": "D:\\projects\\Лабы\\3-й курс\\pppp\\TestFramework\\TestFramework.csproj"
+            },
+            "D:\\projects\\Лабы\\3-й курс\\pppp\\Tests\\Tests.csproj": {
+              "projectPath": "D:\\projects\\Лабы\\3-й курс\\pppp\\Tests\\Tests.csproj"
+            }
+          }
+        }
+      },
+      "warningProperties": {
+        "warnAsError": [
+          "NU1605"
+        ]
+      },
+      "restoreAuditProperties": {
+        "enableAudit": "true",
+        "auditLevel": "low",
+        "auditMode": "direct"
+      },
+      "SdkAnalysisLevel": "9.0.300"
+    },
+    "frameworks": {
+      "net8.0": {
+        "targetAlias": "net8.0",
+        "imports": [
+          "net461",
+          "net462",
+          "net47",
+          "net471",
+          "net472",
+          "net48",
+          "net481"
+        ],
+        "assetTargetFallback": true,
+        "warn": true,
+        "frameworkReferences": {
+          "Microsoft.NETCore.App": {
+            "privateAssets": "all"
+          }
+        },
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.305/PortableRuntimeIdentifierGraph.json"
+      }
+    }
+  }
+}

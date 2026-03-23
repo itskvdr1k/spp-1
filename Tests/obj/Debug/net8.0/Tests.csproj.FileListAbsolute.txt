@@ -1,0 +1,17 @@
+D:\projects\Лабы\3-й курс\pppp\Tests\obj\Debug\net8.0\Tests.GeneratedMSBuildEditorConfig.editorconfig
+D:\projects\Лабы\3-й курс\pppp\Tests\obj\Debug\net8.0\Tests.AssemblyInfoInputs.cache
+D:\projects\Лабы\3-й курс\pppp\Tests\obj\Debug\net8.0\Tests.AssemblyInfo.cs
+D:\projects\Лабы\3-й курс\pppp\Tests\obj\Debug\net8.0\Tests.csproj.CoreCompileInputs.cache
+D:\projects\Лабы\3-й курс\pppp\Tests\bin\Debug\net8.0\Tests.deps.json
+D:\projects\Лабы\3-й курс\pppp\Tests\bin\Debug\net8.0\Tests.dll
+D:\projects\Лабы\3-й курс\pppp\Tests\bin\Debug\net8.0\Tests.pdb
+D:\projects\Лабы\3-й курс\pppp\Tests\bin\Debug\net8.0\TestedProject.dll
+D:\projects\Лабы\3-й курс\pppp\Tests\bin\Debug\net8.0\TestFramework.dll
+D:\projects\Лабы\3-й курс\pppp\Tests\bin\Debug\net8.0\TestedProject.pdb
+D:\projects\Лабы\3-й курс\pppp\Tests\bin\Debug\net8.0\TestFramework.pdb
+D:\projects\Лабы\3-й курс\pppp\Tests\obj\Debug\net8.0\Tests.csproj.AssemblyReference.cache
+D:\projects\Лабы\3-й курс\pppp\Tests\obj\Debug\net8.0\Tests.csproj.Up2Date
+D:\projects\Лабы\3-й курс\pppp\Tests\obj\Debug\net8.0\Tests.dll
+D:\projects\Лабы\3-й курс\pppp\Tests\obj\Debug\net8.0\refint\Tests.dll
+D:\projects\Лабы\3-й курс\pppp\Tests\obj\Debug\net8.0\Tests.pdb
+D:\projects\Лабы\3-й курс\pppp\Tests\obj\Debug\net8.0\ref\Tests.dll

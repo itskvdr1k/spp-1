@@ -1,0 +1,117 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\projects\\\u041B\u0430\u0431\u044B\\3-\u0439 \u043A\u0443\u0440\u0441\\pppp\\Lab1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E94B82F6-1A13-415C-A083-557622068C79}|..\\TestFramework\\TestFramework.csproj|d:\\projects\\\u043B\u0430\u0431\u044B\\3-\u0439 \u043A\u0443\u0440\u0441\\pppp\\testframework\\testexecutor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E94B82F6-1A13-415C-A083-557622068C79}|..\\TestFramework\\TestFramework.csproj|d:\\projects\\\u043B\u0430\u0431\u044B\\3-\u0439 \u043A\u0443\u0440\u0441\\pppp\\testframework\\parallelconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E94B82F6-1A13-415C-A083-557622068C79}|..\\TestFramework\\TestFramework.csproj|d:\\projects\\\u043B\u0430\u0431\u044B\\3-\u0439 \u043A\u0443\u0440\u0441\\pppp\\testframework\\assert.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FAB3612D-820C-441E-A8AD-7B73D7254ACB}|TestRunner.csproj|d:\\projects\\\u043B\u0430\u0431\u044B\\3-\u0439 \u043A\u0443\u0440\u0441\\pppp\\lab1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FAB3612D-820C-441E-A8AD-7B73D7254ACB}|TestRunner.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E94B82F6-1A13-415C-A083-557622068C79}|..\\TestFramework\\TestFramework.csproj|d:\\projects\\\u043B\u0430\u0431\u044B\\3-\u0439 \u043A\u0443\u0440\u0441\\pppp\\testframework\\safeconsole.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D927FE9-CEB3-4E7C-A6B0-589A456DE738}|..\\Tests\\Tests.csproj|d:\\projects\\\u043B\u0430\u0431\u044B\\3-\u0439 \u043A\u0443\u0440\u0441\\pppp\\tests\\calculatorparalleltests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Assert.cs",
+              "DocumentMoniker": "D:\\projects\\\u041B\u0430\u0431\u044B\\3-\u0439 \u043A\u0443\u0440\u0441\\pppp\\TestFramework\\Assert.cs",
+              "RelativeDocumentMoniker": "..\\TestFramework\\Assert.cs",
+              "ToolTip": "D:\\projects\\\u041B\u0430\u0431\u044B\\3-\u0439 \u043A\u0443\u0440\u0441\\pppp\\TestFramework\\Assert.cs",
+              "RelativeToolTip": "..\\TestFramework\\Assert.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-23T08:59:15.813Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "SafeConsole.cs",
+              "DocumentMoniker": "D:\\projects\\\u041B\u0430\u0431\u044B\\3-\u0439 \u043A\u0443\u0440\u0441\\pppp\\TestFramework\\SafeConsole.cs",
+              "RelativeDocumentMoniker": "..\\TestFramework\\SafeConsole.cs",
+              "ToolTip": "D:\\projects\\\u041B\u0430\u0431\u044B\\3-\u0439 \u043A\u0443\u0440\u0441\\pppp\\TestFramework\\SafeConsole.cs",
+              "RelativeToolTip": "..\\TestFramework\\SafeConsole.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-23T08:58:50.445Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ParallelConfig.cs",
+              "DocumentMoniker": "D:\\projects\\\u041B\u0430\u0431\u044B\\3-\u0439 \u043A\u0443\u0440\u0441\\pppp\\TestFramework\\ParallelConfig.cs",
+              "RelativeDocumentMoniker": "..\\TestFramework\\ParallelConfig.cs",
+              "ToolTip": "D:\\projects\\\u041B\u0430\u0431\u044B\\3-\u0439 \u043A\u0443\u0440\u0441\\pppp\\TestFramework\\ParallelConfig.cs",
+              "RelativeToolTip": "..\\TestFramework\\ParallelConfig.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-23T08:55:06.014Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "TestExecutor.cs",
+              "DocumentMoniker": "D:\\projects\\\u041B\u0430\u0431\u044B\\3-\u0439 \u043A\u0443\u0440\u0441\\pppp\\TestFramework\\TestExecutor.cs",
+              "RelativeDocumentMoniker": "..\\TestFramework\\TestExecutor.cs",
+              "ToolTip": "D:\\projects\\\u041B\u0430\u0431\u044B\\3-\u0439 \u043A\u0443\u0440\u0441\\pppp\\TestFramework\\TestExecutor.cs",
+              "RelativeToolTip": "..\\TestFramework\\TestExecutor.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-23T08:51:31.613Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\projects\\\u041B\u0430\u0431\u044B\\3-\u0439 \u043A\u0443\u0440\u0441\\pppp\\Lab1\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "D:\\projects\\\u041B\u0430\u0431\u044B\\3-\u0439 \u043A\u0443\u0440\u0441\\pppp\\Lab1\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAowBAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-23T08:50:29.94Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "CalculatorParallelTests.cs",
+              "DocumentMoniker": "D:\\projects\\\u041B\u0430\u0431\u044B\\3-\u0439 \u043A\u0443\u0440\u0441\\pppp\\Tests\\CalculatorParallelTests.cs",
+              "RelativeDocumentMoniker": "..\\Tests\\CalculatorParallelTests.cs",
+              "ToolTip": "D:\\projects\\\u041B\u0430\u0431\u044B\\3-\u0439 \u043A\u0443\u0440\u0441\\pppp\\Tests\\CalculatorParallelTests.cs",
+              "RelativeToolTip": "..\\Tests\\CalculatorParallelTests.cs",
+              "ViewState": "AgIAADIAAAAAAAAAAAAowFQAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-23T08:50:00.315Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
